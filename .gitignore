@@ -1,0 +1,23 @@
+# Local user configuration & policy locks (never commit)
+config.json
+config.local.json
+*.local.json
+*.local.yml
+*.local.yaml
+dsh-lock.patch.yml
+.env
+.env.*
+
+# Dependencies & runtime artifacts
+node_modules/
+*.log
+*.tmp
+.cache/
+dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

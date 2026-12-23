@@ -1,0 +1,29 @@
+# Example DSH headless patch overlay.
+# Copy to ~/.ai-dispatch/dsh-lock.patch.yml and replace all <placeholders>.
+# Reference it from ~/.ai-dispatch/config.json via:
+#   "targets": { "dsh": { "dshPatchPath": "~/.ai-dispatch/dsh-lock.patch.yml" } }
+- id: llm-pi-ai
+  config:
+    providers:
+      <provider-id>:
+        displayName: <provider-display-name>
+        api: anthropic-messages
+        baseURL: <https://your-provider-endpoint.example.com>
+        apiKeyEnv: <YOUR_API_KEY_ENV_VAR>
+        models:
+          - id: <your-model-id>
+            name: <your-model-display-name>
+            input:
+              - text
+            reasoningEfforts:
+              off: null
+              low: low
+              medium: medium
+              high: high
+              xhigh: xhigh
+- id: agent-default-model
+  name: "@deepseek-ai/dsh-agent-default-model"
+  config:
+    provider: <provider-id>
+    model: <your-model-id>
+    reasoningEffort: xhigh

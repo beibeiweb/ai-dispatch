@@ -1,0 +1,60 @@
+{
+  "defaultTimeoutSec": 120,
+  "targets": {
+    "claude": {
+      "defaultModel": "<your-claude-model-id>",
+      "defaultEffort": "medium",
+      "allowedModels": ["<your-claude-model-id>"],
+      "allowedEfforts": ["medium"],
+      "lockModel": false,
+      "lockEffort": false,
+      "timeoutSec": 120
+    },
+    "codex": {
+      "defaultModel": "<your-codex-model-id>",
+      "defaultEffort": "medium",
+      "allowedModels": ["<your-codex-model-id>"],
+      "allowedEfforts": ["medium", "high"],
+      "lockModel": false,
+      "lockEffort": false,
+      "timeoutSec": 180
+    },
+    "dsh": {
+      "dshPatchPath": "~/.ai-dispatch/dsh-lock.patch.yml",
+      "timeoutSec": 180
+    }
+  },
+  "adapters": {
+    "grok": {
+      "command": "grok",
+      "args": [],
+      "promptMode": "arg",
+      "promptFlag": "-p",
+      "modelFlag": "--model",
+      "effortFlag": null,
+      "jsonFlag": null,
+      "neverAskArgs": [],
+      "blockedFlags": ["--model", "-m"]
+    },
+    "opencode": {
+      "command": "opencode",
+      "args": ["run"],
+      "promptMode": "stdin",
+      "modelFlag": "--model",
+      "effortFlag": null,
+      "jsonFlag": null,
+      "neverAskArgs": [],
+      "blockedFlags": ["--model", "-m"]
+    },
+    "qwen": {
+      "command": "qwen",
+      "args": ["-p"],
+      "promptMode": "arg",
+      "modelFlag": "--model",
+      "effortFlag": null,
+      "jsonFlag": null,
+      "neverAskArgs": [],
+      "blockedFlags": ["--model", "-m"]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ai-dispatch",
+  "version": "1.0.0",
+  "description": "Universal cross-platform AI CLI dispatcher and single manual skill for Claude Code, Codex, DeepSeek Harness (dsh), and custom CLI adapters.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kelvin Liu (https://github.com/beibeiweb)",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "ai-dispatch": "./scripts/dispatch.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node scripts/dispatch.mjs --doctor",
+    "list": "node scripts/dispatch.mjs --list"
+  }
+}

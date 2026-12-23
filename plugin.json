@@ -1,0 +1,15 @@
+{
+  "name": "ai-dispatch",
+  "displayName": "AI Dispatch",
+  "version": "1.0.0",
+  "description": "Manually dispatch a single task to Claude Code, Codex, DeepSeek Harness (dsh), or any custom AI CLI with explicit model and reasoning effort via a safe cross-platform Node.js dispatcher.",
+  "author": {
+    "name": "Kelvin Liu",
+    "url": "https://github.com/beibeiweb"
+  },
+  "suggestedPrompts": [
+    "/ai-dispatch claude model=<model> effort=medium Review the current git diff (read-only)",
+    "/ai-dispatch codex model=<model> effort=high Fix the failing test and explain the root cause",
+    "/ai-dispatch dsh Break this feature idea into concrete specs and edge cases"
+  ]
+}
