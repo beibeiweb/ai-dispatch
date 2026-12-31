@@ -14,7 +14,13 @@ Calling external AI CLIs from coding agents or scripts often breaks in subtle wa
 - **Multiline, CJK, and quote-heavy prompts** fail under shell escaping.
 - **Runaway background processes** linger after a timeout without process-tree cleanup.
 
-`ai-dispatch` solves all of these in one small Node.js script (`scripts/dispatch.mjs`, Node ≥ 20, zero npm dependencies) wrapped by a single manual-invocation skill (`skills/ai-dispatch/SKILL.md`).
+`ai-dispatch` solves all of these in one small Node.js script (`scripts/dispatch.mjs`, Node ≥ 20, zero npm dependencies) wrapped by a single manual-invocation skill ([`skills/ai-dispatch/SKILL.md`](skills/ai-dispatch/SKILL.md) · [简体中文](skills/ai-dispatch/SKILL.zh-CN.md)).
+
+## When to use it
+
+- You work in one AI coding agent but want a second opinion, a review, or a heavy task from another CLI (Claude Code, Codex, DeepSeek Harness, or your own adapter) without leaving your workflow.
+- You need the exact model and reasoning effort pinned per call, for cost, quality, or reproducibility.
+- You script AI CLIs from automation and need predictable stdin handling, timeouts, process-tree cleanup, and exit codes.
 
 ## Features
 
@@ -127,3 +133,7 @@ GitHub Actions CI runs `node --test`, `--list`, and `--doctor` across `ubuntu-la
 ## License
 
 [MIT](LICENSE) © 2026 Kelvin Liu ([XiaoMing_ANAN](https://github.com/beibeiweb))
+
+## Related skills
+
+- [blender-ai-modeling](https://github.com/beibeiweb/blender-ai-modeling) — skills that make an AI agent build editable, textureable, animatable 3D assets in Blender, with part-by-part character modeling. Bilingual (English / 简体中文).

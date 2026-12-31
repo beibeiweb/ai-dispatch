@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # AI Dispatch
 
+[English](SKILL.md) · [简体中文](SKILL.zh-CN.md)
+
 Run **one** external AI CLI cleanly across Windows, macOS, and Linux using `scripts/dispatch.mjs`. The user explicitly controls which target AI, model, and reasoning effort to invoke on each `/ai-dispatch` command.
 
 ## 1. Parse the User's Instruction

@@ -14,7 +14,13 @@
 - **多行、中文、引号转义崩溃**：通过 shell 字符串拼接长 Prompt 容易出错。
 - **超时后子进程残留**：缺乏进程树级别强杀。
 
-`ai-dispatch` 用一个零依赖 Node.js 脚本（`scripts/dispatch.mjs`，要求 Node ≥ 20）+ 一个手动触发的统一 Skill（`skills/ai-dispatch/SKILL.md`）彻底解决这些问题。
+`ai-dispatch` 用一个零依赖 Node.js 脚本（`scripts/dispatch.mjs`，要求 Node ≥ 20）+ 一个手动触发的统一 Skill（[`skills/ai-dispatch/SKILL.md`](skills/ai-dispatch/SKILL.md) · [简体中文](skills/ai-dispatch/SKILL.zh-CN.md)）彻底解决这些问题。
+
+## 适用场景
+
+- 你在一个 AI 编程 Agent 里工作，但想让另一个 CLI（Claude Code、Codex、DeepSeek Harness 或自定义适配器）给第二意见、做审查或跑重活，又不想切换工作流。
+- 你需要每次调用都精确指定模型和推理强度，控制成本、质量或可复现性。
+- 你在自动化脚本里调用 AI CLI，需要可预期的标准输入处理、超时、进程树清理和退出码。
 
 ## 核心特性
 
@@ -101,3 +107,7 @@ npm test
 ## 开源协议
 
 [MIT](LICENSE) © 2026 Kelvin Liu ([XiaoMing_ANAN](https://github.com/beibeiweb))
+
+## 相关 Skill
+
+- [blender-ai-modeling](https://github.com/beibeiweb/blender-ai-modeling) — 让 AI agent 在 Blender 里做可编辑、可贴图、可动画的 3D 资产，含人物分部件建模流程。中英双版。
